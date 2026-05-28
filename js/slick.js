@@ -1,5 +1,5 @@
 $(function () {
-  $(".p-q-reviews-list").slick({
+  $(".p-d-reviews-list").slick({
     infinite: true,
     slidesToShow: 1,
     slidesToScroll: 1,
@@ -10,7 +10,7 @@ $(function () {
     dots: false,
     centerMode: false,
     cssEase: "linear",
-    prevArrow: ".p-q-reviews-list-left",
-    nextArrow: ".p-q-reviews-list-right",
+    prevArrow: ".p-d-reviews-list-left",
+    nextArrow: ".p-d-reviews-list-right",
   });
 });

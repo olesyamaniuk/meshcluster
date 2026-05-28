@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rajdhani:wght@300;400;500;600;700&display=swap");
 
 *,
 *::before,
@@ -11,9 +11,9 @@ html {
 
 body {
   margin: 0;
-  background: #0a1628;
+  background: #0a0e1a;
 
-  color: #f0e6c8;
+  color: #f0f4ff;
 }
 
 h1,
@@ -60,17 +60,17 @@ a {
   scale: 120%;
 }
 
-.p-q-header.is-open .p-q-header-background {
+.p-d-header.is-open .p-d-header-background {
   left: 0;
 }
-.p-q-header-button-wrapper {
+.p-d-header-button-wrapper {
   margin-left: auto;
 }
-.p-q-header-icon {
+.p-d-header-icon {
   display: none;
 }
 
-.p-q-header-icon-button {
+.p-d-header-icon-button {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -78,22 +78,22 @@ a {
   border: none;
   border-radius: 50%;
 }
-.p-q-navigation-list.is-open {
+.p-d-navigation-list.is-open {
   right: 0;
 }
-.p-q-header-icon-menu {
+.p-d-header-icon-menu {
   display: block;
 }
 
-.p-q-header-icon-button.is-open .p-q-header-icon-menu {
+.p-d-header-icon-button.is-open .p-d-header-icon-menu {
   display: none;
 }
 
-.p-q-header-icon-button.is-open .p-q-header-icon-close {
+.p-d-header-icon-button.is-open .p-d-header-icon-close {
   display: block;
 }
 
-.p-q-header {
+.p-d-header {
   position: fixed;
   width: 100%;
   z-index: 5;
@@ -101,10 +101,10 @@ a {
   background: transparent;
   display: flex;
   height: 80px;
-  background: #0a1628;
+  background: #0a0e1a;
 }
 
-.p-q-header-background {
+.p-d-header-background {
   position: absolute;
   top: 0;
   right: 0;
@@ -112,31 +112,31 @@ a {
   left: 100%;
   z-index: -1;
   transition: left 0.3s ease;
-  background: #0a1628;
+  background: #0a0e1a;
 }
-.p-q-header.is-open .p-q-header-background {
+.p-d-header.is-open .p-d-header-background {
   left: 0;
 }
-.p-q-header-button-wrapper {
+.p-d-header-button-wrapper {
   margin-right: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-.p-q-header-icon-menu {
+.p-d-header-icon-menu {
   display: block;
 }
 
-.p-q-header-icon-button.is-open .p-q-header-icon-menu {
+.p-d-header-icon-button.is-open .p-d-header-icon-menu {
   display: none;
 }
 
-.p-q-header-icon-button.is-open .p-q-header-icon-close {
+.p-d-header-icon-button.is-open .p-d-header-icon-close {
   display: block;
 }
 
-.p-q-navigation {
+.p-d-navigation {
   display: -ms-flexbox;
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
@@ -152,7 +152,7 @@ a {
   position: relative;
 }
 
-.p-q-navigation-list {
+.p-d-navigation-list {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -170,51 +170,51 @@ a {
   padding-bottom: 60px;
 
   gap: 28px;
-  background: #0a1628;
+  background: #0a0e1a;
 }
 
-.p-q-navigation-list.is-open {
+.p-d-navigation-list.is-open {
   right: 0;
 }
 
-.p-q-navigation-link {
+.p-d-navigation-link {
   transition: all 0.3s ease-in-out;
   text-decoration: none;
-  color: #f6f2f2;
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
+  color: #f0f4ff;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
   font-size: 24px;
   leading-trim: NONE;
   line-height: 130%;
   letter-spacing: 0%;
 }
 
-.p-q-navigation-link:hover,
-.p-q-navigatioт-link:focus {
-  color: #a8ff78;
+.p-d-navigation-link:hover,
+.p-d-navigatioт-link:focus {
+  color: #00e5ff;
 }
 
-.p-q-header.is-open {
+.p-d-header.is-open {
   background-color: transparent;
 }
 
-.p-q-navigation-img {
+.p-d-navigation-img {
   display: none;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-navigation-img {
+@media screen and (min-width: 1192px) {
+  .p-d-navigation-img {
     display: block;
-    margin-right: 490px;
+    margin-right: 510px;
   }
-  .p-q-policy-terms-header-icon-menu {
+  .p-d-policy-terms-header-icon-menu {
     display: none;
   }
-  .p-q-header-button-wrapper {
+  .p-d-header-button-wrapper {
     display: none;
   }
-  .p-q-header {
+  .p-d-header {
     width: 100%;
     height: 60px;
     padding: 0;
@@ -224,10 +224,10 @@ a {
     z-index: 1000;
   }
 
-  .p-q-header-icon-button {
+  .p-d-header-icon-button {
     display: none;
   }
-  .p-q-navigation {
+  .p-d-navigation {
     display: flex;
     flex-direction: row;
     flex: 1;
@@ -237,7 +237,7 @@ a {
     margin: auto;
   }
 
-  .p-q-navigation-list {
+  .p-d-navigation-list {
     background-color: transparent;
     flex-direction: row;
     display: flex;
@@ -246,7 +246,7 @@ a {
     margin: auto;
     padding-block: 0;
     flex: 1;
-    gap: 48px;
+    gap: 45px;
     height: 0px;
     display: flex;
     justify-content: center;
@@ -255,8 +255,8 @@ a {
     padding: 0;
   }
 
-  .p-q-navigation-link {
-    font-family: DM Sans;
+  .p-d-navigation-link {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
@@ -265,11 +265,11 @@ a {
     letter-spacing: 0%;
   }
 
-  .p-q-navigation-item-desk {
+  .p-d-navigation-item-desk {
     display: none;
   }
 }
-.p-q-home {
+.p-d-home {
   width: 375px;
 
   background-repeat: no-repeat;
@@ -279,58 +279,50 @@ a {
 
   margin: auto;
 }
-.p-q-home-container {
+.p-d-home-container {
   width: 375px;
   height: 812px;
-  padding: 100px 16px 0px;
+  padding: 140px 16px 0px;
   margin: auto;
 }
 
-.p-q-home-title {
-  font-family: DM Sans;
+.p-d-home-title {
+  font-family: Rajdhani;
   font-weight: 700;
   font-style: Bold;
-  font-size: 56px;
+  font-size: 64px;
   leading-trim: NONE;
   line-height: 120%;
   letter-spacing: 0%;
-  color: #a8ff78;
+
+  color: #00e5ff;
 }
 
-.p-q-home-text {
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
+.p-d-home-text {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
   font-size: 24px;
   leading-trim: NONE;
   line-height: 130%;
   letter-spacing: 0%;
+  text-align: center;
 
-  padding: 16px 0 48px;
+  padding: 32px 70px 16px;
 }
-.p-q-home-text-two {
-  font-family: "DM Sans", sans-serif;
+.p-d-home-text-two {
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
-
-  padding-bottom: 266px;
-}
-.p-q-home-link {
-  width: 256px;
-  margin: auto;
-  transition: all 0.3s ease-in-out;
+  text-align: center;
 }
 
-.p-q-home-link:hover {
-  transform: scale(1.1);
-}
-
-@media screen and (min-width: 1206px) {
-  .p-q-home {
+@media screen and (min-width: 1192px) {
+  .p-d-home {
     width: auto;
 
     background-repeat: no-repeat;
@@ -341,54 +333,50 @@ a {
     margin: auto;
   }
 
-  .p-q-home-container {
+  .p-d-home-container {
     width: 1440px;
-    height: 693px;
-    padding: 139px 160px 0px;
+    height: 572px;
+    padding: 150px 160px 0px;
     margin: auto;
   }
 
-  .p-q-home-title {
-    font-family: DM Sans;
+  .p-d-home-title {
+    font-family: Rajdhani;
     font-weight: 700;
     font-style: Bold;
-    font-size: 72px;
+    font-size: 96px;
     leading-trim: NONE;
     line-height: 120%;
     letter-spacing: 0%;
   }
 
-  .p-q-home-text {
-    font-family: DM Sans;
-    font-weight: 500;
-    font-style: Medium;
+  .p-d-home-text {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
     font-size: 28px;
     leading-trim: NONE;
     line-height: 130%;
     letter-spacing: 0%;
-    width: 534px;
-    padding: 32px 0 96px;
+    text-align: left;
+    padding: 48px 0 16px;
   }
-  .p-q-home-text-two {
-    font-family: "DM Sans", sans-serif;
+  .p-d-home-text-two {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
+    text-align: left;
     width: 448px;
-    padding-bottom: 48px;
-  }
-  .p-q-home-link {
-    margin: 0;
-    transition: all 0.3s ease-in-out;
   }
 }
 
-.p-q-about-container {
+.p-d-about-container {
   width: 375px;
-  height: 1200px;
+  height: 1088px;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: top;
@@ -396,40 +384,39 @@ a {
   padding: 60px 16px 0px;
   margin: auto;
 }
-.p-q-about-title {
-  font-family: DM Sans;
+.p-d-about-title {
+  font-family: Rajdhani;
   font-weight: 700;
   font-style: Bold;
-  font-size: 36px;
+  font-size: 40px;
   leading-trim: NONE;
   line-height: 120%;
   letter-spacing: 0%;
+  color: #00e5ff;
 }
-.p-q-about-list {
+.p-d-about-list {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  padding: 64px 16px 0;
+  padding: 52px 0px 0;
 }
-.p-q-about-list-two {
-  padding-top: 227px;
-}
-.p-q-about-text {
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 20px;
+
+.p-d-about-text {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 18px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
-  color: #a8ff78;
+  color: #00e5ff;
 }
 
-.p-q-about-text-bold {
-  font-family: DM Sans;
+.p-d-about-text-bold {
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
-  font-size: 18px;
+  font-size: 16px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
@@ -437,44 +424,40 @@ a {
   padding-top: 8px;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-about-container {
+@media screen and (min-width: 1192px) {
+  .p-d-about-container {
     width: 1440px;
-    height: 848px;
+    height: 731px;
     padding: 80px 160px;
     background-image: url("/img/Features\ \(1\).png");
   }
-  .p-q-about-title {
-    font-family: DM Sans;
+  .p-d-about-title {
+    font-family: Rajdhani;
     font-weight: 700;
     font-style: Bold;
-    font-size: 48px;
+    font-size: 56px;
     leading-trim: NONE;
     line-height: 120%;
     letter-spacing: 0%;
   }
-  .p-q-about-list {
+  .p-d-about-list {
     gap: 24px;
-    padding: 80px 0 0;
-    width: 528px;
-    margin: 0 16px;
+    padding: 64px 0 0;
+    width: 544px;
   }
-  .p-q-about-list-two {
-    padding-top: 77px;
-    margin: 0 0 0 576px;
-  }
-  .p-q-about-text {
-    font-family: DM Sans;
-    font-weight: 500;
-    font-style: Medium;
+
+  .p-d-about-text {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
     font-size: 20px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
   }
 
-  .p-q-about-text-bold {
-    font-family: DM Sans;
+  .p-d-about-text-bold {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
@@ -486,112 +469,89 @@ a {
   }
 }
 
-.p-q-why-container {
+.p-d-why-container {
   width: 375px;
   margin: auto;
   padding: 60px 16px;
 }
-.p-q-why-list {
-  padding-top: 48px;
+.p-d-why-list {
+  padding-top: 52px;
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
-.p-q-why-item {
+.p-d-why-item {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  background: #1b4f72;
+  background: #1e2a3a;
+
   width: 343px;
   gap: 8px;
   border-radius: 16px;
   padding: 16px 0;
 }
 
-.p-q-why-text-bold {
+.p-d-why-text-bold {
   width: 343px;
 }
-.p-q-why-text {
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
+.p-d-why-text {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
   font-size: 18px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
-  color: #a8ff78;
+  color: #00e5ff;
   padding: 0 16px;
 }
-.p-q-why-text span {
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 18px;
-  leading-trim: NONE;
-  line-height: 150%;
-  letter-spacing: 0%;
-  color: #a8ff78;
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 24px;
-  leading-trim: NONE;
-  line-height: 130%;
-  letter-spacing: 0%;
-  padding-right: 8px;
-}
-.p-q-why-text-two {
-  font-family: DM Sans;
+
+.p-d-why-text-two {
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
+
   padding: 0 16px;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-why-container {
+@media screen and (min-width: 1192px) {
+  .p-d-why-container {
     width: 1440px;
 
     padding: 80px 160px;
   }
-  .p-q-why-list {
+  .p-d-why-list {
     padding-top: 64px;
     flex-direction: row;
     gap: 32px;
   }
-  .p-q-why-item {
+  .p-d-why-item {
     width: 352px;
 
     gap: 8px;
     border-radius: 16px;
   }
 
-  .p-q-why-text-bold {
+  .p-d-why-text-bold {
     width: 352px;
   }
-  .p-q-why-text {
-    font-family: DM Sans;
-    font-weight: 500;
-    font-style: Medium;
+  .p-d-why-text {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
     font-size: 20px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
   }
-  .p-q-why-text span {
-    font-family: DM Sans;
-    font-weight: 500;
-    font-style: Medium;
-    font-size: 28px;
-    leading-trim: NONE;
-    line-height: 130%;
-    letter-spacing: 0%;
-  }
-  .p-q-why-text-two {
-    font-family: DM Sans;
+
+  .p-d-why-text-two {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
@@ -601,32 +561,30 @@ a {
   }
 }
 
-.p-q-reviews {
-  background: #1b4f72;
-}
-.p-q-reviews-container {
+.p-d-reviews-container {
   margin: auto;
   padding: 60px 16px;
   width: 375px;
 }
-.p-q-reviews-list {
-  padding-top: 64px;
+.p-d-reviews-list {
+  padding-top: 52px;
 }
 
-.p-q-reviews-item {
+.p-d-reviews-item {
   margin: 0 8px auto;
-  background: #0a1628;
+  background: #1e2a3a;
+
   width: 300px;
 
   border-radius: 16px;
   padding: 16px;
 }
 
-.p-q-reviews-img {
+.p-d-reviews-img {
   height: 15px;
 }
-.p-q-reviews-text-bold {
-  font-family: DM Sans;
+.p-d-reviews-text-bold {
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
@@ -637,32 +595,32 @@ a {
   padding: 16px 0;
 }
 
-.p-q-reviews-text {
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
+.p-d-reviews-text {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
   font-size: 18px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
   text-align: right;
 
-  color: #57e8c4;
+  color: #00e5ff;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-reviews-container {
+@media screen and (min-width: 1192px) {
+  .p-d-reviews-container {
     margin: auto;
     padding: 80px 160px;
     width: 1440px;
   }
-  .p-q-reviews-list {
+  .p-d-reviews-list {
     padding-top: 64px;
   }
-  .p-q-reviews-img {
-    height: 18px;
+  .p-d-reviews-img {
+    height: 17px;
   }
-  .p-q-reviews-item {
+  .p-d-reviews-item {
     margin: 0 16px auto;
     width: 352px;
     height: 232px;
@@ -671,23 +629,20 @@ a {
     padding: 16px;
   }
 
-  .p-q-reviews-text-bold {
-    font-family: DM Sans;
+  .p-d-reviews-text-bold {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
-    padding: 0;
-    height: 108px;
-    margin: 18px 0;
   }
 
-  .p-q-reviews-text {
-    font-family: DM Sans;
-    font-weight: 500;
-    font-style: Medium;
+  .p-d-reviews-text {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
     font-size: 20px;
     leading-trim: NONE;
     line-height: 150%;
@@ -695,59 +650,72 @@ a {
     text-align: right;
   }
 }
-
-.p-q-faq-container {
-  padding: 60px 16px;
+.p-d-faq {
   width: 375px;
-  height: 622px;
+  height: 696px;
   margin: auto;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: top;
   background-image: url("/img/About.png");
 }
+.p-d-faq-container {
+  padding: 60px 16px;
+  width: 375px;
+  height: 696px;
+  margin: auto;
+}
 
-.p-q-faq-item {
-  font-family: DM Sans;
+.p-d-faq-item {
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
   leading-trim: NONE;
   line-height: 150%;
   letter-spacing: 0%;
-  padding-top: 48px;
+
+  padding-top: 52px;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-faq-container {
-    padding: 80px 160px;
-    width: 1440px;
-    height: 444px;
+@media screen and (min-width: 1192px) {
+  .p-d-faq {
+    width: auto;
+    height: 542px;
     margin: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
     background-repeat: no-repeat;
     /* background-size: cover; */
     background-position: top;
     background-image: url("/img/About\ \(1\).png");
   }
+  .p-d-faq-container {
+    padding: 80px 160px;
+    width: 1440px;
+    height: 542px;
+    margin: auto;
+  }
 
-  .p-q-faq-item {
-    font-family: DM Sans;
+  .p-d-faq-item {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
+
     width: 544px;
     padding-top: 64px;
   }
 }
-.p-q-policy-terms-container {
+.p-d-policy-terms-container {
   padding: 120px 16px 40px;
   width: 375px;
   margin: auto;
-  color: #0a1628;
-  font-family: DM Sans;
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
@@ -756,41 +724,41 @@ a {
   letter-spacing: 0%;
 }
 
-.p-q-policy-terms-container h1 {
+.p-d-policy-terms-container h1 {
   margin-bottom: 20px;
-  font-family: DM Sans;
+  font-family: Rajdhani;
   font-weight: 700;
   font-style: Bold;
-  font-size: 36px;
+  font-size: 40px;
   leading-trim: NONE;
   line-height: 120%;
   letter-spacing: 0%;
 }
-.p-q-policy-terms-container h3 {
+.p-d-policy-terms-container h2 {
   margin: 20px 0;
-  font-family: DM Sans;
-  font-weight: 500;
-  font-style: Medium;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
   font-size: 24px;
   leading-trim: NONE;
   line-height: 130%;
   letter-spacing: 0%;
 }
 
-.p-q-policy-terms-container ul {
+.p-d-policy-terms-container ul {
   list-style-type: disc;
   margin-left: 20px;
 }
-.p-q-policy-terms-container a {
+.p-d-policy-terms-container a {
   text-decoration: none;
-  color: #000000;
+  color: #f0f4ff;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-policy-terms-container {
+@media screen and (min-width: 1192px) {
+  .p-d-policy-terms-container {
     padding: 140px 160px 80px;
     width: 1440px;
-    font-family: "DM Sans", sans-serif;
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
@@ -798,19 +766,19 @@ a {
     line-height: 150%;
     letter-spacing: 0%;
   }
-  .p-q-policy-terms-container h1 {
-    font-family: DM Sans;
+  .p-d-policy-terms-container h1 {
+    font-family: Rajdhani;
     font-weight: 700;
     font-style: Bold;
-    font-size: 48px;
+    font-size: 56px;
     leading-trim: NONE;
     line-height: 120%;
     letter-spacing: 0%;
   }
-  .p-q-policy-terms-container h3 {
-    font-family: "DM Sans", sans-serif;
-    font-weight: 500;
-    font-style: Medium;
+  .p-d-policy-terms-container h3 {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
     font-size: 28px;
     leading-trim: NONE;
     line-height: 130%;
@@ -818,7 +786,7 @@ a {
   }
 }
 
-.p-q-footer-container {
+.p-d-footer-container {
   width: 375px;
   padding: 40px 16px 16px;
   margin: auto;
@@ -828,16 +796,16 @@ a {
   gap: 40px;
 }
 
-.p-q-footer-wrapper {
+.p-d-footer-wrapper {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-.p-q-footer-text {
+.p-d-footer-text {
   text-decoration: none;
   color: inherit;
-  font-family: "DM Sans", sans-serif;
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 16px;
@@ -847,8 +815,8 @@ a {
   text-align: center;
 }
 
-.p-q-footer-copyright {
-  font-family: "DM Sans", sans-serif;
+.p-d-footer-copyright {
+  font-family: Inter;
   font-weight: 400;
   font-style: Regular;
   font-size: 11px;
@@ -858,32 +826,32 @@ a {
   text-align: center;
 }
 
-@media screen and (min-width: 1206px) {
-  .p-q-footer-container {
+@media screen and (min-width: 1192px) {
+  .p-d-footer-container {
     width: 1440px;
     padding: 40px 160px 16px;
     gap: 40px;
   }
 
-  .p-q-footer-text {
-    font-family: DM Sans;
+  .p-d-footer-text {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 18px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
-    text-align: right;
+    text-align: center;
   }
 
-  .p-q-footer-copyright {
-    font-family: "DM Sans", sans-serif;
+  .p-d-footer-copyright {
+    font-family: Inter;
     font-weight: 400;
     font-style: Regular;
     font-size: 12px;
     leading-trim: NONE;
     line-height: 150%;
     letter-spacing: 0%;
-    text-align: right;
+    text-align: center;
   }
 }
